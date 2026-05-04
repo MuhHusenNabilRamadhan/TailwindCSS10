@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | L'Artiste Bistro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen font-['Montserrat']">
+
+    <div class="bg-white w-full max-w-md p-10 shadow-xl border border-gray-100 relative overflow-hidden">
+        <!-- Dekorasi ala Daiva -->
+        <div class="absolute top-0 left-0 w-full h-1 bg-amber-700"></div>
+
+        <div class="text-center mb-10">
+            <a href="index.html" class="text-2xl font-bold tracking-[0.3em] uppercase block mb-2">L'Artiste</a>
+            <p class="text-[10px] uppercase tracking-widest text-gray-400 italic">Selamat Datang Kembali</p>
+        </div>
+
+        <form action="#" class="space-y-6">
+            <div>
+                <label class="block text-[10px] uppercase tracking-widest font-bold text-gray-600 mb-2">Email Address</label>
+                <input type="email" class="w-full border-b border-gray-300 py-2 focus:border-amber-700 outline-none transition bg-transparent text-sm" placeholder="anda@email.com">
+            </div>
+
+            <div>
+                <label class="block text-[10px] uppercase tracking-widest font-bold text-gray-600 mb-2">Password</label>
+                <input type="password" class="w-full border-b border-gray-300 py-2 focus:border-amber-700 outline-none transition bg-transparent text-sm" placeholder="••••••••">
+            </div>
+
+            <div class="flex items-center justify-between">
+                <label class="flex items-center text-[10px] text-gray-500 uppercase tracking-tighter">
+                    <input type="checkbox" class="mr-2 accent-amber-700"> Ingat Saya
+                </label>
+                <a href="#" class="text-[10px] uppercase text-amber-800 hover:underline">Lupa Password?</a>
+            </div>
+
+            <button type="submit" class="w-full bg-black text-white py-4 text-xs uppercase tracking-[0.2em] font-bold hover:bg-amber-900 transition duration-500 shadow-lg">
+                Masuk ke Akun
+            </button>
+        </form>
+
+        <div class="mt-8 text-center">
+            <p class="text-xs text-gray-400">Belum punya akun? <a href="#" class="text-black font-bold hover:text-amber-700">Daftar Sekarang</a></p>
+            <a href="index.html" class="inline-block mt-6 text-[10px] uppercase text-gray-400 hover:text-black">← Kembali ke Beranda</a>
+        </div>
+    </div>
+
+</body>
+</html>
